@@ -1,0 +1,12 @@
+[Unit]
+Description=Streamlit App
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/genai/cloud_auti/mcp-toolbox/mcp-toolbox/orchestrator
+ExecStart=/home/ubuntu/genai/cloud_auti/mcp-toolbox/mcp-toolbox/orchestrator/genai/bin/streamlit run streamlit_ui.py --server.port=8508 --server.address=0.0.0.0
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

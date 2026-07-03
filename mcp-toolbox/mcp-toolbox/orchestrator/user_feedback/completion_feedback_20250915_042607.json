@@ -1,0 +1,136 @@
+{
+  "workflow_id": "complete_workflow_1757910279719",
+  "timestamp": "2025-09-15T04:25:51.153717",
+  "workflow_results": {
+    "success": true,
+    "processed_requirements": 3,
+    "test_cases_generated": 3,
+    "feedback_processed": 0,
+    "performance_metrics": {
+      "quality_score": 0.7,
+      "success_rate": 1.0,
+      "feedback_rate": 0.0,
+      "retraining_needed": false,
+      "total_operations": 0
+    },
+    "errors": [],
+    "successful_results": [
+      {
+        "success": true,
+        "requirement": "requirements",
+        "enhanced_requirement": "requirements",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "requirement": "requirements",
+          "test_case": "{'test_case': 'TEST CASE: requirements...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\nEXPECTED: Requirement satisfied', 'compliance_validation': {'passed': False, 'score': 0.48, 'missing_elements': [], 'regulatory_section': 'tory Test Cases: Validate regulatory adherence (FD'}}",
+          "user_responses": {
+            "quality_rating": 3,
+            "is_complete": true,
+            "is_clear": true
+          },
+          "timestamp": "fc423415-e181-46dc-8767-4534fc04ac32",
+          "llm_improvements": {},
+          "improvement_questions_count": 6
+        },
+        "test_case": "TEST CASE: requirements...\nOBJECTIVE: Verify requirement compliance\nSTEPS:\n1. Setup test environment\n2. Execute requirement validation\n3. Verify expected outcomes\nEXPECTED: Requirement satisfied",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.48,
+          "missing_elements": [],
+          "regulatory_section": "tory Test Cases: Validate regulatory adherence (FD"
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 1,
+        "final_compliance_score": 0.48,
+        "testcase_id": "MDP-158",
+        "tasks": [
+          "What are some of the things you need to do before you go to bed?"
+        ],
+        "rag_chunks": 4
+      },
+      {
+        "success": true,
+        "requirement": "test_cases",
+        "enhanced_requirement": "test_cases",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "requirement": "test_cases",
+          "test_case": "{'test_case': 'TEST CASE: test_cases...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\nEXPECTED: Requirement satisfied', 'compliance_validation': {'passed': False, 'score': 0.48, 'missing_elements': [], 'regulatory_section': 'tory Test Cases: Validate regulatory adherence (FD'}}",
+          "user_responses": {
+            "quality_rating": 3,
+            "is_complete": true,
+            "is_clear": true
+          },
+          "timestamp": "86ce81dd-1917-4370-aec9-39e83f3a3322",
+          "llm_improvements": {},
+          "improvement_questions_count": 6
+        },
+        "test_case": "TEST CASE: test_cases...\nOBJECTIVE: Verify requirement compliance\nSTEPS:\n1. Setup test environment\n2. Execute requirement validation\n3. Verify expected outcomes\nEXPECTED: Requirement satisfied",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.48,
+          "missing_elements": [],
+          "regulatory_section": "tory Test Cases: Validate regulatory adherence (FD"
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 1,
+        "final_compliance_score": 0.48,
+        "testcase_id": "MDP-159",
+        "tasks": [
+          "test_cases"
+        ],
+        "rag_chunks": 4
+      },
+      {
+        "success": true,
+        "requirement": "datasets",
+        "enhanced_requirement": "datasets",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "requirement": "datasets",
+          "test_case": "{'test_case': 'TEST CASE: datasets...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\nEXPECTED: Requirement satisfied', 'compliance_validation': {'passed': False, 'score': 0.48, 'missing_elements': [], 'regulatory_section': 'ready pilots: data minimization, redaction, and re'}}",
+          "user_responses": {
+            "quality_rating": 3,
+            "is_complete": true,
+            "is_clear": true
+          },
+          "timestamp": "7cf56a81-4168-480f-b0a1-854bfc03775f",
+          "llm_improvements": {},
+          "improvement_questions_count": 6
+        },
+        "test_case": "TEST CASE: datasets...\nOBJECTIVE: Verify requirement compliance\nSTEPS:\n1. Setup test environment\n2. Execute requirement validation\n3. Verify expected outcomes\nEXPECTED: Requirement satisfied",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.48,
+          "missing_elements": [],
+          "regulatory_section": "ready pilots: data minimization, redaction, and re"
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 1,
+        "final_compliance_score": 0.48,
+        "testcase_id": "MDP-160",
+        "tasks": [
+          "Tasks: datasets"
+        ],
+        "rag_chunks": 4
+      }
+    ],
+    "processing_time": 71.4305853843689,
+    "workflow_id": "complete_workflow_1757910279719"
+  },
+  "completion_feedback": {
+    "overall_satisfaction": 3,
+    "test_case_quality": 3,
+    "test_coverage": 3,
+    "time_efficiency": 3,
+    "question_quality": 3,
+    "llm_questions_helpful": true,
+    "smooth_interaction": true,
+    "good_format": true,
+    "would_recommend": true,
+    "overall_score": 3.0
+  }
+}

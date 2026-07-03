@@ -1,0 +1,12 @@
+# Python
+**/venv/
+.venv/
+__pycache__/
+*.pyc
+
+
+**/venv/
+.env
+**/.env
+mcp-toolbox/mcp-toolbox/orchestrator/h2stestcase-626c99ca9bd6.json
+mcp-toolbox/mcp-toolbox/orchestrator/exalted-crane-472704-e0-62e3dba70a9d.json

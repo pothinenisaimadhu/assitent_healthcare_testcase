@@ -1,0 +1,145 @@
+{
+  "workflow_id": "complete_workflow_1758003331838",
+  "timestamp": "2025-09-16T07:05:56.828294",
+  "workflow_results": {
+    "success": true,
+    "processed_requirements": 3,
+    "test_cases_generated": 3,
+    "feedback_processed": 0,
+    "performance_metrics": {
+      "quality_score": 0.7,
+      "success_rate": 1.0,
+      "feedback_rate": 0.0,
+      "retraining_needed": false,
+      "total_operations": 0
+    },
+    "errors": [],
+    "successful_results": [
+      {
+        "success": true,
+        "requirement": "requirements",
+        "enhanced_requirement": "requirements",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "requirement": "requirements",
+          "test_case": "{'test_case': 'TEST CASE: requirements...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\n\\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\\nMissing Elements: audit trail\\n\\nADDITIONAL COMPLIANCE STEPS:\\n\\n--- AUDIT TRAIL COMPLIANCE ---\\n4. Verify audit log creation\\n5. Check audit trail completeness\\n6. Validate audit data integrity\\nVALIDATION: Confirm all actions are logged with timestamps, user IDs, and operation details\\n\\n7. Verify all regulatory requirements are addressed\\n8. Generate comprehensive compliance report\\n\\nEXPECTED: Requirement satisfied\\nCOMPLIANCE EXPECTED: All missing regulatory elements addressed', 'compliance_validation': {'passed': False, 'score': 0.65, 'missing_elements': [], 'regulatory_section': 'Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended', 'iterations': 3}}",
+          "user_responses": {
+            "quality_rating": 3,
+            "is_complete": true,
+            "is_clear": true
+          },
+          "timestamp": "fd6780aa-2613-4224-b729-f695a7d91647",
+          "llm_improvements": {},
+          "improvement_questions_count": 2
+        },
+        "test_case": "TEST CASE: requirements...\nOBJECTIVE: Verify requirement compliance\nSTEPS:\n1. Setup test environment\n2. Execute requirement validation\n3. Verify expected outcomes\n\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\nMissing Elements: audit trail\n\nADDITIONAL COMPLIANCE STEPS:\n\n--- AUDIT TRAIL COMPLIANCE ---\n4. Verify audit log creation\n5. Check audit trail completeness\n6. Validate audit data integrity\nVALIDATION: Confirm all actions are logged with timestamps, user IDs, and operation details\n\n7. Verify all regulatory requirements are addressed\n8. Generate comprehensive compliance report\n\nEXPECTED: Requirement satisfied\nCOMPLIANCE EXPECTED: All missing regulatory elements addressed",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.65,
+          "missing_elements": [],
+          "regulatory_section": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+          "iterations": 3
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 3,
+        "final_compliance_score": 0.65,
+        "remaining_missing_elements": [],
+        "regulatory_section_validated": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+        "testcase_id": "MDP-190",
+        "tasks": [
+          "What are some of the things you need to do before you go to bed?"
+        ],
+        "rag_chunks": 5
+      },
+      {
+        "success": true,
+        "requirement": "test_cases",
+        "enhanced_requirement": "test_cases",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "requirement": "test_cases",
+          "test_case": "{'test_case': 'TEST CASE: test_cases...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\n\\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\\nMissing Elements: audit trail\\n\\nADDITIONAL COMPLIANCE STEPS:\\n\\n--- AUDIT TRAIL COMPLIANCE ---\\n4. Verify audit log creation\\n5. Check audit trail completeness\\n6. Validate audit data integrity\\nVALIDATION: Confirm all actions are logged with timestamps, user IDs, and operation details\\n\\n7. Verify all regulatory requirements are addressed\\n8. Generate comprehensive compliance report\\n\\nEXPECTED: Requirement satisfied\\nCOMPLIANCE EXPECTED: All missing regulatory elements addressed', 'compliance_validation': {'passed': False, 'score': 0.65, 'missing_elements': [], 'regulatory_section': 'Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended', 'iterations': 3}}",
+          "user_responses": {
+            "quality_rating": 3,
+            "is_complete": true,
+            "is_clear": true
+          },
+          "timestamp": "d398a9dd-a6fe-460b-aaa9-6b5a99b88642",
+          "llm_improvements": {},
+          "improvement_questions_count": 2
+        },
+        "test_case": "TEST CASE: test_cases...\nOBJECTIVE: Verify requirement compliance\nSTEPS:\n1. Setup test environment\n2. Execute requirement validation\n3. Verify expected outcomes\n\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\nMissing Elements: audit trail\n\nADDITIONAL COMPLIANCE STEPS:\n\n--- AUDIT TRAIL COMPLIANCE ---\n4. Verify audit log creation\n5. Check audit trail completeness\n6. Validate audit data integrity\nVALIDATION: Confirm all actions are logged with timestamps, user IDs, and operation details\n\n7. Verify all regulatory requirements are addressed\n8. Generate comprehensive compliance report\n\nEXPECTED: Requirement satisfied\nCOMPLIANCE EXPECTED: All missing regulatory elements addressed",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.65,
+          "missing_elements": [],
+          "regulatory_section": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+          "iterations": 3
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 3,
+        "final_compliance_score": 0.65,
+        "remaining_missing_elements": [],
+        "regulatory_section_validated": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+        "testcase_id": "MDP-191",
+        "tasks": [
+          "test_cases"
+        ],
+        "rag_chunks": 5
+      },
+      {
+        "success": true,
+        "requirement": "datasets",
+        "enhanced_requirement": "datasets",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "requirement": "datasets",
+          "test_case": "{'test_case': 'TEST CASE: datasets...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\n\\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\\nMissing Elements: audit trail\\n\\nADDITIONAL COMPLIANCE STEPS:\\n\\n--- AUDIT TRAIL COMPLIANCE ---\\n4. Verify audit log creation\\n5. Check audit trail completeness\\n6. Validate audit data integrity\\nVALIDATION: Confirm all actions are logged with timestamps, user IDs, and operation details\\n\\n7. Verify all regulatory requirements are addressed\\n8. Generate comprehensive compliance report\\n\\nEXPECTED: Requirement satisfied\\nCOMPLIANCE EXPECTED: All missing regulatory elements addressed', 'compliance_validation': {'passed': False, 'score': 0.65, 'missing_elements': [], 'regulatory_section': 'Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended', 'iterations': 3}}",
+          "user_responses": {
+            "quality_rating": 3,
+            "is_complete": true,
+            "is_clear": true
+          },
+          "timestamp": "8d7e9e03-de3b-4ba0-9814-3b96c2eac4f8",
+          "llm_improvements": {},
+          "improvement_questions_count": 2
+        },
+        "test_case": "TEST CASE: datasets...\nOBJECTIVE: Verify requirement compliance\nSTEPS:\n1. Setup test environment\n2. Execute requirement validation\n3. Verify expected outcomes\n\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\nMissing Elements: audit trail\n\nADDITIONAL COMPLIANCE STEPS:\n\n--- AUDIT TRAIL COMPLIANCE ---\n4. Verify audit log creation\n5. Check audit trail completeness\n6. Validate audit data integrity\nVALIDATION: Confirm all actions are logged with timestamps, user IDs, and operation details\n\n7. Verify all regulatory requirements are addressed\n8. Generate comprehensive compliance report\n\nEXPECTED: Requirement satisfied\nCOMPLIANCE EXPECTED: All missing regulatory elements addressed",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.65,
+          "missing_elements": [],
+          "regulatory_section": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+          "iterations": 3
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 3,
+        "final_compliance_score": 0.65,
+        "remaining_missing_elements": [],
+        "regulatory_section_validated": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+        "testcase_id": "MDP-192",
+        "tasks": [
+          "Tasks: datasets"
+        ],
+        "rag_chunks": 5
+      }
+    ],
+    "processing_time": 3024.982347726822,
+    "workflow_id": "complete_workflow_1758003331838"
+  },
+  "completion_feedback": {
+    "overall_satisfaction": 3,
+    "test_case_quality": 3,
+    "test_coverage": 3,
+    "time_efficiency": 3,
+    "question_quality": 3,
+    "llm_questions_helpful": true,
+    "smooth_interaction": true,
+    "good_format": true,
+    "would_recommend": true,
+    "overall_score": 3.0
+  }
+}

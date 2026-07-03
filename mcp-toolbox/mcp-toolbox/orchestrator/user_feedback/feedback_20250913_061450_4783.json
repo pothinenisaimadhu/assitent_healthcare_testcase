@@ -1,0 +1,11 @@
+{
+  "requirement": "test_cases",
+  "test_case": "{'summary': 'Test case for: test_cases...', 'description': 'Tory Test Cases: Validate regulatory compliance (FDA, IEC 62304, ISO 13485). 5 Security/Privacy Test Cases: Validate access controls, encryption, and data masking per HIPAA/GDPR. 6 Performance / Reli...', 'requirement_ref': 'test_cases'}",
+  "timestamp": "2025-09-13T06:14:45.588488",
+  "user_responses": {
+    "quality_rating": 3,
+    "is_complete": false,
+    "is_clear": false,
+    "suggestions": "n"
+  }
+}

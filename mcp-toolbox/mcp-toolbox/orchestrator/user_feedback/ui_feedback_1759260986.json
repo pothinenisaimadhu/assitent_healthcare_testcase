@@ -1,0 +1,16 @@
+{
+  "overall_satisfaction": 3,
+  "quality_rating": 3,
+  "completeness_rating": 3,
+  "efficiency_rating": 3,
+  "question_quality": 3,
+  "llm_helpful": "Yes",
+  "interaction_smooth": "Yes",
+  "format_suitable": "Yes",
+  "missing_features": "",
+  "improvements": "",
+  "recommend": "Yes",
+  "additional_comments": "",
+  "timestamp": 1759260986.9684227,
+  "collection_method": "streamlit_ui"
+}

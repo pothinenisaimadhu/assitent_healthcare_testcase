@@ -1,0 +1,155 @@
+{
+  "workflow_id": "complete_workflow_1758259971895",
+  "timestamp": "2025-09-19T05:33:18.207479",
+  "workflow_results": {
+    "success": true,
+    "processed_requirements": 3,
+    "test_cases_generated": 3,
+    "feedback_processed": 0,
+    "performance_metrics": {
+      "quality_score": 0.7,
+      "success_rate": 1.0,
+      "feedback_rate": 0.0,
+      "retraining_needed": false,
+      "total_operations": 0
+    },
+    "errors": [],
+    "successful_results": [
+      {
+        "success": true,
+        "requirement": "requirements",
+        "enhanced_requirement": "requirements",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "requirement": "requirements",
+          "test_case_summary": "{'test_case': 'TEST CASE: requirements...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\n\\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\\nMissing Elements: audit trail\\n\\nADDITIONAL COMPLIANCE STEPS:\\n\\n--- AUDI",
+          "feedback_responses": {
+            "overall_rating": 4,
+            "quality_rating": 4,
+            "completeness": 3,
+            "clarity": 4,
+            "time_efficiency": 5,
+            "would_recommend": true
+          },
+          "timestamp": 1758259990.2054815,
+          "collection_method": "automatic",
+          "created_at": "2025-09-19 11:03:10"
+        },
+        "test_case": "TEST CASE: requirements...\nOBJECTIVE: Verify requirement compliance\nSTEPS:\n1. Setup test environment\n2. Execute requirement validation\n3. Verify expected outcomes\n\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\nMissing Elements: audit trail\n\nADDITIONAL COMPLIANCE STEPS:\n\n--- AUDIT TRAIL COMPLIANCE ---\n4. Verify audit log creation\n5. Check audit trail completeness\n6. Validate audit data integrity\nVALIDATION: Confirm all actions are logged with timestamps, user IDs, and operation details\n\n7. Verify all regulatory requirements are addressed\n8. Generate comprehensive compliance report\n\nEXPECTED: Requirement satisfied\nCOMPLIANCE EXPECTED: All missing regulatory elements addressed",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.65,
+          "missing_elements": [],
+          "regulatory_section": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+          "iterations": 3
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 3,
+        "final_compliance_score": 0.65,
+        "remaining_missing_elements": [],
+        "regulatory_section_validated": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+        "testcase_id": "TC-1AC9897E",
+        "tasks": [
+          "Please provide the requirements you want broken down into testable tasks.  I need the text of the requirements to help you."
+        ],
+        "rag_chunks": 5
+      },
+      {
+        "success": true,
+        "requirement": "test_cases",
+        "enhanced_requirement": "test_cases",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "requirement": "test_cases",
+          "test_case_summary": "{'test_case': 'TEST CASE: test_cases...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\n\\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\\nMissing Elements: audit trail\\n\\nADDITIONAL COMPLIANCE STEPS:\\n\\n--- AUDIT ",
+          "feedback_responses": {
+            "overall_rating": 4,
+            "quality_rating": 4,
+            "completeness": 3,
+            "clarity": 4,
+            "time_efficiency": 4,
+            "would_recommend": true
+          },
+          "timestamp": 1758259994.6254992,
+          "collection_method": "automatic",
+          "created_at": "2025-09-19 11:03:14"
+        },
+        "test_case": "TEST CASE: test_cases...\nOBJECTIVE: Verify requirement compliance\nSTEPS:\n1. Setup test environment\n2. Execute requirement validation\n3. Verify expected outcomes\n\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\nMissing Elements: audit trail\n\nADDITIONAL COMPLIANCE STEPS:\n\n--- AUDIT TRAIL COMPLIANCE ---\n4. Verify audit log creation\n5. Check audit trail completeness\n6. Validate audit data integrity\nVALIDATION: Confirm all actions are logged with timestamps, user IDs, and operation details\n\n7. Verify all regulatory requirements are addressed\n8. Generate comprehensive compliance report\n\nEXPECTED: Requirement satisfied\nCOMPLIANCE EXPECTED: All missing regulatory elements addressed",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.65,
+          "missing_elements": [],
+          "regulatory_section": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+          "iterations": 3
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 3,
+        "final_compliance_score": 0.65,
+        "remaining_missing_elements": [],
+        "regulatory_section_validated": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+        "testcase_id": "TC-E56A46D0",
+        "tasks": [
+          "Please provide the requirement you would like broken down into testable tasks.  I need the requirement text to help you."
+        ],
+        "rag_chunks": 5
+      },
+      {
+        "success": true,
+        "requirement": "datasets",
+        "enhanced_requirement": "datasets",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "requirement": "datasets",
+          "test_case_summary": "{'test_case': 'TEST CASE: datasets...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\nEXPECTED: Requirement satisfied', 'compliance_validation': {'passed': False, 'score': 0.1, 'missing_elements': [], 'regu",
+          "feedback_responses": {
+            "overall_rating": 3,
+            "quality_rating": 3,
+            "completeness": 3,
+            "clarity": 3,
+            "time_efficiency": 5,
+            "would_recommend": false
+          },
+          "timestamp": 1758259997.7737427,
+          "collection_method": "automatic",
+          "created_at": "2025-09-19 11:03:17"
+        },
+        "test_case": "TEST CASE: datasets...\nOBJECTIVE: Verify requirement compliance\nSTEPS:\n1. Setup test environment\n2. Execute requirement validation\n3. Verify expected outcomes\nEXPECTED: Requirement satisfied",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.1,
+          "missing_elements": [],
+          "regulatory_section": "GDPR Article 25: Data protection by design and by default",
+          "iterations": 3
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 3,
+        "final_compliance_score": 0.1,
+        "remaining_missing_elements": [],
+        "regulatory_section_validated": "GDPR Article 25: Data protection by design and by default",
+        "testcase_id": "TC-09F0B842",
+        "tasks": [
+          "Please provide the requirement for \"datasets\".  I need the requirement's text to break it down into testable tasks.  For example, a requirement might be:  \"The system shall support loading datasets in CSV and JSON format.\"  Then I can give you testable tasks."
+        ],
+        "rag_chunks": 5
+      }
+    ],
+    "processing_time": 26.309601306915283,
+    "workflow_id": "complete_workflow_1758259971895"
+  },
+  "completion_feedback": {
+    "overall_satisfaction": 4,
+    "test_case_quality": 4,
+    "test_coverage": 4,
+    "time_efficiency": 4,
+    "overall_score": 4.0,
+    "question_quality": 4,
+    "llm_questions_helpful": true,
+    "smooth_interaction": true,
+    "good_format": true,
+    "would_recommend": true,
+    "ui_mode": true
+  }
+}

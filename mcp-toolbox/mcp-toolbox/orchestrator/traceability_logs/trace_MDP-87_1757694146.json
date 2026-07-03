@@ -1,0 +1,13 @@
+{
+  "test_case_id": "MDP-87",
+  "regulatory_chunk_ids": [
+    "pdf_0",
+    "pdf_1",
+    "pdf_2",
+    "pdf_3",
+    "pdf_4"
+  ],
+  "timestamp": 1757694146.84363,
+  "created_timestamp": "2025-09-12 21:52:26",
+  "chunk_count": 5
+}

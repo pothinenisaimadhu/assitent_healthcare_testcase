@@ -1,0 +1,115 @@
+{
+  "workflow_id": "complete_workflow_1757748280371",
+  "timestamp": "2025-09-13T07:26:45.547541",
+  "workflow_results": {
+    "success": true,
+    "processed_requirements": 3,
+    "test_cases_generated": 3,
+    "feedback_processed": 0,
+    "performance_metrics": {
+      "quality_score": 0.7,
+      "success_rate": 1.0,
+      "feedback_rate": 0.0,
+      "retraining_needed": false,
+      "total_operations": 0
+    },
+    "errors": [],
+    "successful_results": [
+      {
+        "success": true,
+        "requirement": "requirements",
+        "enhanced_requirement": "requirements",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "error": "cannot access local variable 'testcase_id' where it is not associated with a value",
+          "collected": false
+        },
+        "test_case": {
+          "summary": "Enhanced test case for: requirements...",
+          "requirement_ref": "requirements",
+          "description": "Test case to validate: requirements\n\nRegulatory context: tory Test Cases: Validate regulatory adherence (FDA, IEC 62304,\nISO 13485).\n5\nSecurity / Privacy Tes...",
+          "llm_enhanced": true,
+          "test_steps": "1. Review requirement and setup test environment\n2. Execute functional validation\n3. Verify expected outcomes\n4. Document results and verify compliance",
+          "acceptance_criteria": "Test passes when requirement is fully validated",
+          "compliance_context": "tory Test Cases: Validate regulatory adherence (FDA, IEC 62304,\nISO 13485).\n5\nSecurity / Privacy Test Cases: Validate access controls, encryption, and data masking per\nHIPAA/GDPR.\n6\nPerformance / Reliability Test Cases: Verify throughput, latency, and failover performance.\n7\nUI / Usability Test Cases: Validate user interface flows and accessibility features.\n8\nData / ETL Test Cases: Validate data import/export, HL7/FHIR transformations, and\nintegrity.\n9\nRegression Test Cases: Re-run after changes to ensure no unintended breakage.\n10\nAcceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended\nbusiness value.\n11\nSmoke / Sanity Test Cases: Quick checks for basic functionality before deeper testing.\n12\nEnd-to-End Test Cases: Validate complete user journeys across integrated systems.\nProblems (Why this Solution is Needed)\n1\nRegulatory complexity: Multiple overlapping standards require heavy evidence and audits.\n2\nSpec variety & format: Requirements come in varied forma\nariety & format: Requirements come in varied formats (PDF, Word, XML,\nHL7/FHIR).\n3\nManual effort: QA teams spend excessive time converting requirements into test cases.\n4\nTraceability burden: Maintaining REQ→TEST→DEFECT→EVIDENCE links is error-prone.\n5\nPrivacy & data governance: PHI/PII rules (GDPR/HIPAA) restrict test data and storage.\n6\nScalability & consistency: Manual test creation leads to inconsistent coverage.\n7\nMaintenance & drift: Standards evolve; test cases must stay up-to-date.\n8\nToolchain fragmentation: Teams use different ALM tools (Jira, Polarion, Azure DevOps).\nObjectives (Success Criteria)\n1\nAutonomously generate high-quality test cases from structured and unstructured\nspecifications.\n2\nEnsure full requirement-to-test traceability with audit-ready evidence.\n3\nIntegrate bi-directionally with Jira, Polarion, and Azure DevOps.\n4\nEmbed compliance checks for FDA, IEC 62304, ISO 13485, ISO 9001, and ISO 27001.\n5\nSupport GDPR-ready pilots: data minimization, redaction, and re",
+          "enhancement_timestamp": "unknown",
+          "questions_answered": 0
+        },
+        "testcase_id": "MDP-138",
+        "tasks": [
+          "What are some of the things you need to do before you go to bed?"
+        ],
+        "rag_chunks": 4
+      },
+      {
+        "success": true,
+        "requirement": "test_cases",
+        "enhanced_requirement": "test_cases",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "error": "cannot access local variable 'testcase_id' where it is not associated with a value",
+          "collected": false
+        },
+        "test_case": {
+          "summary": "Enhanced test case for: test_cases...",
+          "requirement_ref": "test_cases",
+          "description": "Test case to validate: test_cases\n\nRegulatory context: tory Test Cases: Validate regulatory adherence (FDA, IEC 62304,\nISO 13485).\n5\nSecurity / Privacy Tes...",
+          "llm_enhanced": true,
+          "test_steps": "1. Review requirement and setup test environment\n2. Execute functional validation\n3. Verify expected outcomes\n4. Document results and verify compliance",
+          "acceptance_criteria": "Test passes when requirement is fully validated",
+          "compliance_context": "tory Test Cases: Validate regulatory adherence (FDA, IEC 62304,\nISO 13485).\n5\nSecurity / Privacy Test Cases: Validate access controls, encryption, and data masking per\nHIPAA/GDPR.\n6\nPerformance / Reliability Test Cases: Verify throughput, latency, and failover performance.\n7\nUI / Usability Test Cases: Validate user interface flows and accessibility features.\n8\nData / ETL Test Cases: Validate data import/export, HL7/FHIR transformations, and\nintegrity.\n9\nRegression Test Cases: Re-run after changes to ensure no unintended breakage.\n10\nAcceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended\nbusiness value.\n11\nSmoke / Sanity Test Cases: Quick checks for basic functionality before deeper testing.\n12\nEnd-to-End Test Cases: Validate complete user journeys across integrated systems.\nProblems (Why this Solution is Needed)\n1\nRegulatory complexity: Multiple overlapping standards require heavy evidence and audits.\n2\nSpec variety & format: Requirements come in varied forma\nariety & format: Requirements come in varied formats (PDF, Word, XML,\nHL7/FHIR).\n3\nManual effort: QA teams spend excessive time converting requirements into test cases.\n4\nTraceability burden: Maintaining REQ→TEST→DEFECT→EVIDENCE links is error-prone.\n5\nPrivacy & data governance: PHI/PII rules (GDPR/HIPAA) restrict test data and storage.\n6\nScalability & consistency: Manual test creation leads to inconsistent coverage.\n7\nMaintenance & drift: Standards evolve; test cases must stay up-to-date.\n8\nToolchain fragmentation: Teams use different ALM tools (Jira, Polarion, Azure DevOps).\nObjectives (Success Criteria)\n1\nAutonomously generate high-quality test cases from structured and unstructured\nspecifications.\n2\nEnsure full requirement-to-test traceability with audit-ready evidence.\n3\nIntegrate bi-directionally with Jira, Polarion, and Azure DevOps.\n4\nEmbed compliance checks for FDA, IEC 62304, ISO 13485, ISO 9001, and ISO 27001.\n5\nSupport GDPR-ready pilots: data minimization, redaction, and re",
+          "enhancement_timestamp": "unknown",
+          "questions_answered": 0
+        },
+        "testcase_id": "MDP-139",
+        "tasks": [
+          "test_cases"
+        ],
+        "rag_chunks": 4
+      },
+      {
+        "success": true,
+        "requirement": "datasets",
+        "enhanced_requirement": "datasets",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": {
+          "error": "cannot access local variable 'testcase_id' where it is not associated with a value",
+          "collected": false
+        },
+        "test_case": {
+          "summary": "Enhanced test case for: datasets...",
+          "requirement_ref": "datasets",
+          "description": "Test case to validate: datasets\n\nRegulatory context: ready pilots: data minimization, redaction, and regional processing.\n6\nProvide governance, RBAC, and...",
+          "llm_enhanced": true,
+          "test_steps": "1. Review requirement and setup test environment\n2. Prepare test data according to requirements\n3. Execute data validation tests\n4. Document results and verify compliance",
+          "acceptance_criteria": "Test passes when requirement is fully validated",
+          "compliance_context": "ready pilots: data minimization, redaction, and regional processing.\n6\nProvide governance, RBAC, and encrypted secure storage of QA artifacts.\n7\nEnable continuous learning from reviewer edits and execution feedback.\n\ntory Test Cases: Validate regulatory adherence (FDA, IEC 62304,\nISO 13485).\n5\nSecurity / Privacy Test Cases: Validate access controls, encryption, and data masking per\nHIPAA/GDPR.\n6\nPerformance / Reliability Test Cases: Verify throughput, latency, and failover performance.\n7\nUI / Usability Test Cases: Validate user interface flows and accessibility features.\n8\nData / ETL Test Cases: Validate data import/export, HL7/FHIR transformations, and\nintegrity.\n9\nRegression Test Cases: Re-run after changes to ensure no unintended breakage.\n10\nAcceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended\nbusiness value.\n11\nSmoke / Sanity Test Cases: Quick checks for basic functionality before deeper testing.\n12\nEnd-to-End Test Cases: Validate complete user journeys across integrated systems.\nProblems (Why this Solution is Needed)\n1\nRegulatory complexity: Multiple overlapping standards require heavy evidence and audits.\n2\nSpec variety & format: Requirements come in varied forma",
+          "enhancement_timestamp": "unknown",
+          "questions_answered": 0
+        },
+        "testcase_id": "MDP-140",
+        "tasks": [
+          "Tasks: datasets"
+        ],
+        "rag_chunks": 4
+      }
+    ],
+    "processing_time": 125.1706223487854,
+    "workflow_id": "complete_workflow_1757748280371"
+  },
+  "completion_feedback": {
+    "overall_satisfaction": 3,
+    "test_case_quality": 3,
+    "test_coverage": 3,
+    "time_efficiency": 3,
+    "question_quality": 3,
+    "llm_questions_helpful": true,
+    "smooth_interaction": true,
+    "good_format": true,
+    "would_recommend": true,
+    "overall_score": 3.0
+  }
+}

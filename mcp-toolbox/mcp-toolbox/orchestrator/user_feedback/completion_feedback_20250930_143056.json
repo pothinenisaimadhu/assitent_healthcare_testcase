@@ -1,0 +1,113 @@
+{
+  "workflow_id": "complete_workflow_1759242623026",
+  "timestamp": "2025-09-30T14:30:56.262460",
+  "workflow_results": {
+    "success": true,
+    "processed_requirements": 3,
+    "test_cases_generated": 3,
+    "feedback_processed": 0,
+    "performance_metrics": {
+      "quality_score": 0.7,
+      "success_rate": 1.0,
+      "feedback_rate": 0.0,
+      "retraining_needed": false,
+      "total_operations": 0
+    },
+    "errors": [],
+    "successful_results": [
+      {
+        "success": true,
+        "requirement": "requirements",
+        "enhanced_requirement": "requirements",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": null,
+        "test_case": "1. Adding specific test steps for each missing compliance element 2. Including validation criteria for regulatory requirements 3. Maintaining the original test structure 4. Adding compliance verification steps\n\nCOMPLIANCE STEPS:\n- Verify audit trail generation and logging",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.42000000000000004,
+          "missing_elements": [],
+          "regulatory_section": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+          "iterations": 3
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 3,
+        "final_compliance_score": 0.42000000000000004,
+        "remaining_missing_elements": [],
+        "regulatory_section_validated": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+        "testcase_id": "TC-4AE875F2",
+        "tasks": [
+          "Identify the requirements of a task."
+        ],
+        "rag_chunks": 5
+      },
+      {
+        "success": true,
+        "requirement": "test_cases",
+        "enhanced_requirement": "test_cases",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": null,
+        "test_case": "1. Adding specific test steps for each missing compliance element 2. Including validation criteria for regulatory requirements 3. Maintaining the original test structure 4. Adding compliance verification steps\n\nCOMPLIANCE STEPS:\n- Verify audit trail generation and logging",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.42000000000000004,
+          "missing_elements": [],
+          "regulatory_section": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+          "iterations": 3
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 3,
+        "final_compliance_score": 0.42000000000000004,
+        "remaining_missing_elements": [],
+        "regulatory_section_validated": "Acceptance / UAT Test Cases: Ensure customer-facing requirements deliver intended",
+        "testcase_id": "TC-06BF5E70",
+        "tasks": [
+          "test_cases = list(map(int, input().split()))"
+        ],
+        "rag_chunks": 5
+      },
+      {
+        "success": true,
+        "requirement": "datasets",
+        "enhanced_requirement": "datasets",
+        "intelligent_analysis": {},
+        "user_responses": {},
+        "user_feedback": null,
+        "test_case": "1. Adding specific test steps for each missing compliance element 2. Including validation criteria for regulatory requirements 3. Maintaining the original test structure 4. Adding compliance verification steps",
+        "compliance_validation": {
+          "passed": false,
+          "score": 0.0,
+          "missing_elements": [],
+          "regulatory_section": "GDPR Article 25: Data protection by design and by default",
+          "iterations": 3
+        },
+        "regulatory_compliance_passed": false,
+        "compliance_iterations": 3,
+        "final_compliance_score": 0.0,
+        "remaining_missing_elements": [],
+        "regulatory_section_validated": "GDPR Article 25: Data protection by design and by default",
+        "testcase_id": "TC-91D5A7B0",
+        "tasks": [
+          "List each task on a new line: datasets"
+        ],
+        "rag_chunks": 5
+      }
+    ],
+    "processing_time": 33.233723640441895,
+    "workflow_id": "complete_workflow_1759242623026"
+  },
+  "completion_feedback": {
+    "overall_satisfaction": 4,
+    "test_case_quality": 4,
+    "test_coverage": 4,
+    "time_efficiency": 4,
+    "overall_score": 4.0,
+    "question_quality": 4,
+    "llm_questions_helpful": true,
+    "smooth_interaction": true,
+    "good_format": true,
+    "would_recommend": true,
+    "ui_mode": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "requirement": "requirements",
+  "test_case_summary": "{'test_case': 'TEST CASE: requirements...\\nOBJECTIVE: Verify requirement compliance\\nSTEPS:\\n1. Setup test environment\\n2. Execute requirement validation\\n3. Verify expected outcomes\\n\\n=== COMPLIANCE ENHANCEMENT REQUIRED ===\\nMissing Elements: audit trail\\n\\nADDITIONAL COMPLIANCE STEPS:\\n\\n--- AUDI",
+  "feedback_responses": {
+    "status": "auto_generated",
+    "test_case_created": "yes",
+    "processing_completed": "yes"
+  },
+  "timestamp": "7a01e768-ca67-404a-b99e-59236802ca16",
+  "collection_method": "automatic"
+}

@@ -1,0 +1,13 @@
+{
+  "test_case_id": "MDP-110",
+  "regulatory_chunk_ids": [
+    "fca598b794ef85cb96d90c1bc5e0484c8bdfd4a061d97ae1d75bdadec2152dd6",
+    "6d02ac83c8ef108e591238d99335a5e35f3fb4d9907cf20b3628e45bed257c05",
+    "3dee9cf792b27a9eefbddc37c04465d441d881689146f986e60892b14afb8616",
+    "d289a5974c88521da5efa3049804fa7d2b81a226096f709f55cbc2977420fab8",
+    "d1ae76561c187e078c29c9fb93ddb05688a12fe35e2a49161cce9851f5389064"
+  ],
+  "timestamp": 1757703491.3044186,
+  "created_timestamp": "2025-09-13 00:28:11",
+  "chunk_count": 5
+}
